@@ -71,7 +71,7 @@ export default function Hero({ onNavigate, openAdmin, dbStatus, onGetCv }) {
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-sans font-extrabold tracking-tighter leading-none text-white mb-4">
                 FULL STACK <br/>
                 <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#00F5FF] to-[#8B5CF6]">
-                  ARCHITECT.
+                  Developer
                 </span>
               </h1>
             </div>
@@ -86,7 +86,7 @@ export default function Hero({ onNavigate, openAdmin, dbStatus, onGetCv }) {
             </div>
 
             <p className="text-gray-400 text-sm sm:text-base max-w-md leading-relaxed font-sans">
-              I am <span className="text-white font-semibold">Kishan Chaurasiya</span>. I build futuristic, high-performance web applications with MERN stack & cutting-edge UI engineering.
+              I am <span className="text-white font-semibold">Kishan Chaurasiya</span>. I build futuristic, high-performance web applications with FULL stack & cutting-edge UI engineering.
             </p>
           </div>
 
@@ -125,7 +125,7 @@ export default function Hero({ onNavigate, openAdmin, dbStatus, onGetCv }) {
           {/* Connected profiles & Quick Admin Shortcut */}
           <div className="flex items-center justify-start gap-4 pt-6 mt-6 border-t border-white/5 text-gray-500 relative z-10">
             <a
-              href="https://github.com"
+              href="https://github.com/kishanchaurasiya607-ui"
               target="_blank"
               rel="noreferrer"
               className="hover:text-[#00F5FF] transition-colors"
@@ -219,7 +219,7 @@ export default function Hero({ onNavigate, openAdmin, dbStatus, onGetCv }) {
           {/* Floating Pro Badge */}
           <div className="absolute -bottom-4 -right-4 bg-gradient-to-br from-[#8B5CF6] to-[#00F5FF] text-white p-3.5 rounded-2xl shadow-2xl shadow-purple-500/20 text-center font-mono hover:scale-105 active:scale-95 transition-all cursor-pointer z-20">
             <Code2 className="w-5 h-5 mx-auto mb-1 animate-pulse" />
-            <span className="text-[10px] block font-extrabold uppercase tracking-widest">MERN Pro</span>
+            <span className="text-[10px] block font-extrabold uppercase tracking-widest ">MERN Pro</span>
           </div>
         </div>
 
