@@ -1,0 +1,270 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "Space Grotesk", monospace;
+}
+
+/* Base resets & glowing scrollbar */
+html {
+  scroll-behavior: smooth;
+  background-color: #050816;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050816;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 99px;
+  border: 2px solid #050816;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 245, 255, 0.2);
+}
+
+/* Infinite Marquee Animation keyframes */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+
+/* Typing pulse animation cursor */
+@keyframes pulse-fast {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.animate-pulse-fast {
+  animation: pulse-fast 0.8s infinite;
+}
+
+/* Spinning Slow logo */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
+/* Mesh grid overlays */
+.bg-grid-white\/\[0\.01\] {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Ensure inputs and textareas are selectable even if parent has select-none */
+input, textarea, [contenteditable="true"] {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+}
+
+/* ==================== LIGHT MODE STYLING SYSTEM ==================== */
+.light-mode {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+.light-mode ::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+.light-mode ::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.1);
+  border: 2px solid #f8fafc;
+}
+
+.light-mode canvas {
+  opacity: 0.18 !important; /* Make canvas grid/dots subtle in light theme */
+}
+
+/* Light mode section backgrounds */
+.light-mode section,
+.light-mode #testimonials,
+.light-mode #experience {
+  background-color: #f1f5f9 !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+.light-mode section:nth-child(even) {
+  background-color: #e2e8f0 !important;
+}
+
+/* Cards & containers styling in light mode */
+.light-mode .bg-white\/\[0\.02\],
+.light-mode .bg-white\/\[0\.03\],
+.light-mode .bg-white\/5,
+.light-mode .bg-white\/10,
+.light-mode .bg-black\/20,
+.light-mode .bg-black\/40,
+.light-mode .bg-\[\#0b0f24\],
+.light-mode .bg-\[\#0a0e28\],
+.light-mode .bg-\[\#050816\] {
+  background-color: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -2px rgba(0, 0, 0, 0.04) !important;
+}
+
+.light-mode .border-white\/5,
+.light-mode .border-white\/10 {
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Navigation Header styling in light mode */
+.light-mode header {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+.light-mode header span {
+  color: #0f172a !important;
+}
+
+.light-mode header nav button {
+  color: #475569 !important;
+}
+
+.light-mode header nav button:hover {
+  color: #0284c7 !important;
+}
+
+/* Active navigation item indicator */
+.light-mode header nav button.text-\[\#00F5FF\] {
+  color: #0284c7 !important;
+}
+
+.light-mode header nav button.text-\[\#00F5FF\] span {
+  background-color: #0284c7 !important;
+}
+
+/* Global Typography adjustments for maximum contrast */
+.light-mode h1,
+.light-mode h2,
+.light-mode h3,
+.light-mode h4,
+.light-mode .text-white {
+  color: #0f172a !important;
+}
+
+.light-mode p,
+.light-mode .text-gray-300,
+.light-mode .text-gray-400 {
+  color: #334155 !important;
+}
+
+.light-mode .text-gray-500,
+.light-mode .text-gray-600 {
+  color: #64748b !important;
+}
+
+/* Experience timeline line & nodes */
+.light-mode .border-l-2 {
+  border-color: #cbd5e1 !important;
+}
+
+.light-mode .absolute.-left-\[45px\] {
+  background-color: #ffffff !important;
+  border-color: #94a3b8 !important;
+}
+
+/* Modals & popup overlays */
+.light-mode .fixed.inset-0.bg-black\/80 {
+  background-color: rgba(15, 23, 42, 0.65) !important;
+}
+
+.light-mode .fixed.inset-0 .bg-\[\#0b0f24\],
+.light-mode .fixed.inset-0 .bg-\[\#0a0e28\]\/95 {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Input boxes in light mode */
+.light-mode input[type="text"],
+.light-mode input[type="email"],
+.light-mode input[type="password"],
+.light-mode textarea {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+.light-mode input::placeholder,
+.light-mode textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+.light-mode input:focus,
+.light-mode textarea:focus {
+  border-color: #0284c7 !important;
+  box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.2) !important;
+}
+
+/* Primary Cyan/Blue buttons adjustment */
+.light-mode button.bg-\[\#00F5FF\],
+.light-mode a.bg-\[\#00F5FF\],
+.light-mode button.bg-gradient-to-r.from-\[\#00F5FF\] {
+  background-image: linear-gradient(to right, #0284c7, #4f46e5) !important;
+  color: #ffffff !important;
+  text-shadow: none !important;
+  box-shadow: 0 4px 14px 0 rgba(2, 132, 199, 0.25) !important;
+}
+
+.light-mode button.bg-[#00F5FF]\/10 {
+  background-color: rgba(2, 132, 199, 0.08) !important;
+  color: #0284c7 !important;
+  border-color: rgba(2, 132, 199, 0.15) !important;
+}
+
+.light-mode .text-\[\#00F5FF\] {
+  color: #0284c7 !important;
+}
+
+.light-mode .border-\[\#00F5FF\]\/20 {
+  border-color: rgba(2, 132, 199, 0.15) !important;
+}
+
+.light-mode .bg-\[\#050816\]\/95 {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+}
+
